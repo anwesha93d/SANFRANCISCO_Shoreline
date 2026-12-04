@@ -1,0 +1,5 @@
+Swan 3D model
+Source: https://www.innerscene.com/tools/library/3d-parts/swan-e38bf639
+Original model: Innerscene; license: CC0 (public domain dedication).
+The original GLB was converted to USD with its materials and textures.
+The model is static; the scene animates its position, heading and gentle bob.

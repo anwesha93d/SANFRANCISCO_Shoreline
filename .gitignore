@@ -1,0 +1,11 @@
+# Rendered image sequences and videos (too large for GitHub)
+**/Past_Sequence/
+**/PresentSequence/
+**/FutureSequence/
+**/animations/**/*.png
+**/animations/**/*.mp4
+SanFranciscoShorelinr_FinalUSDSubmission_DasAnwesha/SanFranciscoShoreline_Submission.mp4
+
+# Python cache
+__pycache__/
+*.pyc

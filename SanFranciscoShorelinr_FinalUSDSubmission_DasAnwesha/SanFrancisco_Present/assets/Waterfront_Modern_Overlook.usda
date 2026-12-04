@@ -1,0 +1,877 @@
+#usda 1.0
+(
+    defaultPrim = "ModernOverlook"
+    metersPerUnit = 0.01
+    upAxis = "Y"
+)
+
+def Xform "ModernOverlook"
+{
+    def Xform "MovingAssembly" {
+        def Cube "DeckStructure" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (0, -12, 0)
+            double3 xformOp:scale = (700, 24, 400)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "DeckPaving" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.67, 0.61, 0.52)]
+            double3 xformOp:translate = (0, 1, 0)
+            double3 xformOp:scale = (690, 4, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_0" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (-300, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_1" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (-250, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_2" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (-200, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_3" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (-150, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_4" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (-100, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_5" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (-50, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_6" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (0, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_7" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (50, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_8" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (100, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_9" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (150, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_10" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (200, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_11" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (250, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointX_12" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (300, 3.1, 0)
+            double3 xformOp:scale = (0.8, 0.25, 390)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointZ_0" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (0, 3.2, -150)
+            double3 xformOp:scale = (690, 0.25, 0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointZ_1" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (0, 3.2, -100)
+            double3 xformOp:scale = (690, 0.25, 0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointZ_2" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (0, 3.2, -50)
+            double3 xformOp:scale = (690, 0.25, 0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointZ_3" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (0, 3.2, 0)
+            double3 xformOp:scale = (690, 0.25, 0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointZ_4" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (0, 3.2, 50)
+            double3 xformOp:scale = (690, 0.25, 0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointZ_5" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (0, 3.2, 100)
+            double3 xformOp:scale = (690, 0.25, 0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "PavingJointZ_6" {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (0, 3.2, 150)
+            double3 xformOp:scale = (690, 0.25, 0.8)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Xform "Railings" {
+            def Cylinder "Front_Post_0" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-340, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Front_Post_1" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-272, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Front_Post_2" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-204, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Front_Post_3" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-136, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Front_Post_4" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-68, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Front_Post_5" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (0, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Front_Post_6" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (68, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Front_Post_7" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (136, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Front_Post_8" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (204, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Front_Post_9" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (272, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Front_Post_10" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (340, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cube "Front_Top" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (0, 108, -195)
+                double3 xformOp:scale = (685, 4, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Front_Mid" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (0, 65, -195)
+                double3 xformOp:scale = (685, 4, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Front_Lower" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (0, 28, -195)
+                double3 xformOp:scale = (685, 4, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cylinder "Rear_Post_0" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-340, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Rear_Post_1" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-272, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Rear_Post_2" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-204, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Rear_Post_3" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-136, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Rear_Post_4" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-68, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Rear_Post_5" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (0, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Rear_Post_6" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (68, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Rear_Post_7" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (136, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Rear_Post_8" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (204, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Rear_Post_9" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (272, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "Rear_Post_10" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (340, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cube "Rear_Top" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (0, 108, 195)
+                double3 xformOp:scale = (685, 4, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Rear_Mid" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (0, 65, 195)
+                double3 xformOp:scale = (685, 4, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Rear_Lower" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (0, 28, 195)
+                double3 xformOp:scale = (685, 4, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cylinder "LeftPost_0" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-345, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "LeftPost_1" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-345, 55, -130)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "LeftPost_2" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-345, 55, -65)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "LeftPost_3" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-345, 55, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "LeftPost_4" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-345, 55, 65)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "LeftPost_5" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-345, 55, 130)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "LeftPost_6" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-345, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cube "Left_Top" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-345, 108, 0)
+                double3 xformOp:scale = (4, 4, 390)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Left_Mid" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-345, 65, 0)
+                double3 xformOp:scale = (4, 4, 390)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Left_Lower" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-345, 28, 0)
+                double3 xformOp:scale = (4, 4, 390)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cylinder "EntryPost_0" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (345, 55, -195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "EntryPost_1" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (345, 55, -135)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "EntryPost_2" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (345, 55, 135)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cylinder "EntryPost_3" {
+                uniform token axis = "Y"
+                double radius = 2.5
+                double height = 105
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (345, 55, 195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cube "EntryRail_0_Top" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (345, 108, -165)
+                double3 xformOp:scale = (4, 4, 60)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "EntryRail_0_Mid" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (345, 65, -165)
+                double3 xformOp:scale = (4, 4, 60)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "EntryRail_0_Lower" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (345, 28, -165)
+                double3 xformOp:scale = (4, 4, 60)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "EntryRail_1_Top" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (345, 108, 165)
+                double3 xformOp:scale = (4, 4, 60)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "EntryRail_1_Mid" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (345, 65, 165)
+                double3 xformOp:scale = (4, 4, 60)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "EntryRail_1_Lower" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (345, 28, 165)
+                double3 xformOp:scale = (4, 4, 60)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+        def Xform "Furniture" {
+            def Cube "BenchSeat_0" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.39, 0.22, 0.12)]
+                double3 xformOp:translate = (-190, 48, -65)
+                double3 xformOp:scale = (130, 7, 42)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "BenchBack_0" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.39, 0.22, 0.12)]
+                double3 xformOp:translate = (-190, 77, -82)
+                double3 xformOp:scale = (130, 55, 6)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "BenchLeg_0_0" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-240, 25, -65)
+                double3 xformOp:scale = (7, 46, 7)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "BenchLeg_0_1" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (-140, 25, -65)
+                double3 xformOp:scale = (7, 46, 7)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "BenchSeat_1" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.39, 0.22, 0.12)]
+                double3 xformOp:translate = (80, 48, -65)
+                double3 xformOp:scale = (130, 7, 42)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "BenchBack_1" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.39, 0.22, 0.12)]
+                double3 xformOp:translate = (80, 77, -82)
+                double3 xformOp:scale = (130, 55, 6)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "BenchLeg_1_0" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (30, 25, -65)
+                double3 xformOp:scale = (7, 46, 7)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "BenchLeg_1_1" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+                double3 xformOp:translate = (130, 25, -65)
+                double3 xformOp:scale = (7, 46, 7)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Planter_0" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.39, 0.22, 0.12)]
+                double3 xformOp:translate = (-240, 28, 100)
+                double3 xformOp:scale = (100, 52, 55)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Soil_0" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.14, 0.11, 0.08)]
+                double3 xformOp:translate = (-240, 55, 100)
+                double3 xformOp:scale = (90, 3, 45)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_0_0" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (-276, 73, 93)
+                double3 xformOp:scale = (4, 32, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_0_1" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (-264, 77, 107)
+                double3 xformOp:scale = (4, 40, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_0_2" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (-252, 81, 93)
+                double3 xformOp:scale = (4, 48, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_0_3" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (-240, 73, 107)
+                double3 xformOp:scale = (4, 32, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_0_4" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (-228, 77, 93)
+                double3 xformOp:scale = (4, 40, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_0_5" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (-216, 81, 107)
+                double3 xformOp:scale = (4, 48, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_0_6" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (-204, 73, 93)
+                double3 xformOp:scale = (4, 32, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Planter_1" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.39, 0.22, 0.12)]
+                double3 xformOp:translate = (175, 28, 100)
+                double3 xformOp:scale = (100, 52, 55)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Soil_1" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.14, 0.11, 0.08)]
+                double3 xformOp:translate = (175, 55, 100)
+                double3 xformOp:scale = (90, 3, 45)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_1_0" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (139, 73, 93)
+                double3 xformOp:scale = (4, 32, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_1_1" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (151, 77, 107)
+                double3 xformOp:scale = (4, 40, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_1_2" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (163, 81, 93)
+                double3 xformOp:scale = (4, 48, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_1_3" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (175, 73, 107)
+                double3 xformOp:scale = (4, 32, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_1_4" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (187, 77, 93)
+                double3 xformOp:scale = (4, 40, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_1_5" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (199, 81, 107)
+                double3 xformOp:scale = (4, 48, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "Plant_1_6" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.19, 0.32, 0.14)]
+                double3 xformOp:translate = (211, 73, 93)
+                double3 xformOp:scale = (4, 32, 4)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+        def Xform "Lighting" {
+            def Cylinder "LightPost_0" {
+                uniform token axis = "Y"
+                double radius = 4
+                double height = 125
+                color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+                double3 xformOp:translate = (-310, 65, -155)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cube "Lamp_0" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.95, 0.75, 0.38)]
+                double3 xformOp:translate = (-310, 135, -155)
+                double3 xformOp:scale = (16, 17, 16)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "LampCap_0" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+                double3 xformOp:translate = (-310, 145, -155)
+                double3 xformOp:scale = (19, 3, 19)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cylinder "LightPost_1" {
+                uniform token axis = "Y"
+                double radius = 4
+                double height = 125
+                color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+                double3 xformOp:translate = (310, 65, -155)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cube "Lamp_1" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.95, 0.75, 0.38)]
+                double3 xformOp:translate = (310, 135, -155)
+                double3 xformOp:scale = (16, 17, 16)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "LampCap_1" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+                double3 xformOp:translate = (310, 145, -155)
+                double3 xformOp:scale = (19, 3, 19)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cylinder "LightPost_2" {
+                uniform token axis = "Y"
+                double radius = 4
+                double height = 125
+                color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+                double3 xformOp:translate = (-310, 65, 155)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cube "Lamp_2" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.95, 0.75, 0.38)]
+                double3 xformOp:translate = (-310, 135, 155)
+                double3 xformOp:scale = (16, 17, 16)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "LampCap_2" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+                double3 xformOp:translate = (-310, 145, 155)
+                double3 xformOp:scale = (19, 3, 19)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cylinder "LightPost_3" {
+                uniform token axis = "Y"
+                double radius = 4
+                double height = 125
+                color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+                double3 xformOp:translate = (310, 65, 155)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            def Cube "Lamp_3" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.95, 0.75, 0.38)]
+                double3 xformOp:translate = (310, 135, 155)
+                double3 xformOp:scale = (16, 17, 16)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            def Cube "LampCap_3" {
+                double size = 1
+                color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+                double3 xformOp:translate = (310, 145, 155)
+                double3 xformOp:scale = (19, 3, 19)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+    def Xform "FixedGuidePiles" {
+        def Cylinder "Pile_0" {
+            uniform token axis = "Y"
+            double radius = 18
+            double height = 230
+            color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+            double3 xformOp:translate = (-240, -115, -120)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Cylinder "Collar_0" {
+            uniform token axis = "Y"
+            double radius = 23
+            double height = 18
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (-240, -28, -120)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Cylinder "Pile_1" {
+            uniform token axis = "Y"
+            double radius = 18
+            double height = 230
+            color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+            double3 xformOp:translate = (240, -115, -120)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Cylinder "Collar_1" {
+            uniform token axis = "Y"
+            double radius = 23
+            double height = 18
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (240, -28, -120)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Cylinder "Pile_2" {
+            uniform token axis = "Y"
+            double radius = 18
+            double height = 230
+            color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+            double3 xformOp:translate = (-240, -115, 120)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Cylinder "Collar_2" {
+            uniform token axis = "Y"
+            double radius = 23
+            double height = 18
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (-240, -28, 120)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Cylinder "Pile_3" {
+            uniform token axis = "Y"
+            double radius = 18
+            double height = 230
+            color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+            double3 xformOp:translate = (240, -115, 120)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        def Cylinder "Collar_3" {
+            uniform token axis = "Y"
+            double radius = 23
+            double height = 18
+            color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+            double3 xformOp:translate = (240, -28, 120)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}

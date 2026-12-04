@@ -1,0 +1,48 @@
+"""Build a separate, small physics test; does not edit the waterfront stage."""
+from pathlib import Path
+from pxr import Gf, Usd, UsdGeom, UsdPhysics, Vt
+
+out = Path(__file__).with_name('rising_platform_contact.usda')
+stage = Usd.Stage.CreateNew(str(out))
+UsdGeom.SetStageUpAxis(stage, UsdGeom.Tokens.y)
+UsdGeom.SetStageMetersPerUnit(stage, 0.01)
+stage.SetStartTimeCode(0)
+stage.SetEndTimeCode(240)
+stage.SetTimeCodesPerSecond(60)
+stage.SetFramesPerSecond(60)
+root = UsdGeom.Xform.Define(stage, '/PhysicsContactTest')
+stage.SetDefaultPrim(root.GetPrim())
+scene = UsdPhysics.Scene.Define(stage, '/PhysicsContactTest/PhysicsScene')
+scene.CreateGravityDirectionAttr().Set(Gf.Vec3f(0, -1, 0))
+scene.CreateGravityMagnitudeAttr().Set(981.0)
+
+deck = UsdGeom.Xform.Define(stage, '/PhysicsContactTest/RisingPlatform')
+pos = deck.AddTranslateOp()
+for t, y in [(0, 0), (30, 0), (240, 100)]:
+    pos.Set(Gf.Vec3d(0, y, 0), t)
+pos.Set(Gf.Vec3d(0, 0, 0))
+body = UsdPhysics.RigidBodyAPI.Apply(deck.GetPrim())
+body.CreateKinematicEnabledAttr().Set(True)
+deck_shape = UsdGeom.Cube.Define(stage, '/PhysicsContactTest/RisingPlatform/DeckCollider')
+deck_shape.CreateSizeAttr().Set(1)
+deck_shape.AddScaleOp().Set(Gf.Vec3f(400, 10, 300))
+deck_shape.CreateDisplayColorAttr().Set(Vt.Vec3fArray([Gf.Vec3f(.08, .52, .66)]))
+UsdPhysics.CollisionAPI.Apply(deck_shape.GetPrim())
+
+test_body = UsdGeom.Xform.Define(stage, '/PhysicsContactTest/DynamicTestCube')
+test_body.AddTranslateOp().Set(Gf.Vec3d(0, 25, 0))
+UsdPhysics.RigidBodyAPI.Apply(test_body.GetPrim())
+UsdPhysics.MassAPI.Apply(test_body.GetPrim()).CreateMassAttr().Set(1.0)
+test_shape = UsdGeom.Cube.Define(stage, '/PhysicsContactTest/DynamicTestCube/Shape')
+test_shape.CreateSizeAttr().Set(20)
+test_shape.CreateDisplayColorAttr().Set(Vt.Vec3fArray([Gf.Vec3f(.95, .34, .05)]))
+UsdPhysics.CollisionAPI.Apply(test_shape.GetPrim())
+
+floor = UsdGeom.Cube.Define(stage, '/PhysicsContactTest/Floor')
+floor.CreateSizeAttr().Set(1)
+floor.AddTranslateOp().Set(Gf.Vec3d(0, -25, 0))
+floor.AddScaleOp().Set(Gf.Vec3f(500, 10, 400))
+floor.CreateDisplayColorAttr().Set(Vt.Vec3fArray([Gf.Vec3f(.2, .23, .26)]))
+UsdPhysics.CollisionAPI.Apply(floor.GetPrim())
+stage.GetRootLayer().Save()
+print('Created', out)

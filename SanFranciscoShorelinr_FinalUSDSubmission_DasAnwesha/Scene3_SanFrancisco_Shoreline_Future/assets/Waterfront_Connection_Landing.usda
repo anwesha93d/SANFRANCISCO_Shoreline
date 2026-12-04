@@ -1,0 +1,234 @@
+#usda 1.0
+(
+    defaultPrim = "WaterfrontLanding"
+    metersPerUnit = 0.01
+    upAxis = "Y"
+)
+
+def Xform "WaterfrontLanding"
+{
+    def Cube "Deck_Structure" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (0, -14, 0)
+        double3 xformOp:scale = (300, 24, 220)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Paving" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.67, 0.61, 0.52)]
+        double3 xformOp:translate = (0, -1, 0)
+        double3 xformOp:scale = (296, 2, 216)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Paving_Joint_X_0" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (-100, 0.1, 0)
+        double3 xformOp:scale = (0.8, 0.25, 216)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Paving_Joint_X_50" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (-50, 0.1, 0)
+        double3 xformOp:scale = (0.8, 0.25, 216)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Paving_Joint_X_100" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (0, 0.1, 0)
+        double3 xformOp:scale = (0.8, 0.25, 216)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Paving_Joint_X_150" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (50, 0.1, 0)
+        double3 xformOp:scale = (0.8, 0.25, 216)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Paving_Joint_X_200" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (100, 0.1, 0)
+        double3 xformOp:scale = (0.8, 0.25, 216)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Paving_Joint_Z_0" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (0, 0.12, -50)
+        double3 xformOp:scale = (296, 0.25, 0.8)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Paving_Joint_Z_50" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (0, 0.12, 0)
+        double3 xformOp:scale = (296, 0.25, 0.8)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Paving_Joint_Z_100" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (0, 0.12, 50)
+        double3 xformOp:scale = (296, 0.25, 0.8)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Outer_Post_0" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (-145, 52, -107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Outer_Post_1" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (-87, 52, -107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Outer_Post_2" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (-29, 52, -107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Outer_Post_3" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (29, 52, -107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Outer_Post_4" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (87, 52, -107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Outer_Post_5" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (145, 52, -107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Outer_Rail_Upper" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (0, 105, -107)
+        double3 xformOp:scale = (294, 4, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Outer_Rail_Mid" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (0, 65, -107)
+        double3 xformOp:scale = (294, 4, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Outer_Rail_Lower" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (0, 28, -107)
+        double3 xformOp:scale = (294, 4, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Inner_Post_0" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (-145, 52, 107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Inner_Post_1" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (-87, 52, 107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Inner_Post_2" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (-29, 52, 107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Inner_Post_3" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (29, 52, 107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Inner_Post_4" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (87, 52, 107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Inner_Post_5" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (145, 52, 107)
+        double3 xformOp:scale = (4, 104, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Inner_Rail_Upper" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (0, 105, 107)
+        double3 xformOp:scale = (294, 4, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Inner_Rail_Mid" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (0, 65, 107)
+        double3 xformOp:scale = (294, 4, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Inner_Rail_Lower" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (0, 28, 107)
+        double3 xformOp:scale = (294, 4, 4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Threshold_Deck" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (-145, 0.25, 0)
+        double3 xformOp:scale = (5, 0.5, 200)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Threshold_Ramp" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.58, 0.62, 0.62)]
+        double3 xformOp:translate = (145, 0.25, 0)
+        double3 xformOp:scale = (5, 0.5, 200)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Underside_Beam_A" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (0, -31, -80)
+        double3 xformOp:scale = (285, 12, 14)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+    def Cube "Underside_Beam_B" {
+        double size = 1
+        color3f[] primvars:displayColor = [(0.26, 0.28, 0.28)]
+        double3 xformOp:translate = (0, -31, 80)
+        double3 xformOp:scale = (285, 12, 14)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+}

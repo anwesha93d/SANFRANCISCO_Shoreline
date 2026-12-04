@@ -1,0 +1,5 @@
+Mute Swan 3D model by vinish.dev
+Source: https://vinish.dev/free-3d-models/water-birds
+License: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Changes: Converted GLB to USD, looped the walking action, and adapted the
+wing joints from the flying action for an upright display pose.
