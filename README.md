@@ -18,12 +18,12 @@ Final project for DSC 553: Designing Digital Worlds, December 2026. Designed and
 
 **Present**
 - Data: monthly mean water level for San Francisco, January to November 2026 (NOAA Tides and Currents, station 9414290)
-- File: `SanFrancisco_Present/data/San_Francisco_water_levels_2026_monthly.csv`
+- File: `SanFranciscoShorelinr_FinalUSDSubmission_DasAnwesha/SanFrancisco_Present/data/San_Francisco_water_levels_2026_monthly.csv`
 - A Python script reads the CSV and sets the water height for each month, 1 cm of data to 1 cm in the scene. The monitor graph follows the same values.
 
 **Future**
 - Data: projected sea level rise for San Francisco by decade, Intermediate-High scenario (California Coastal Commission, 2024 Sea Level Rise Policy Guidance)
-- File: `Scene3_SanFrancisco_Shoreline_Future/data/san_francisco_future_sea_level_scenarios.csv`
+- File: `SanFranciscoShorelinr_FinalUSDSubmission_DasAnwesha/Scene3_SanFrancisco_Shoreline_Future/data/san_francisco_future_sea_level_scenarios.csv`
 - Each decade is converted to rise since 2030 and plays over 160 frames. The water climbs about 134 cm by 2100, the year counter and gauge count up, and the platforms lift with the water.
 
 Both scenes are visual interpretations of the data. They are not tide simulations or flood forecasts.
@@ -43,32 +43,36 @@ The project takes its starting point from Jean Baudrillard's Simulacra and Simul
 ## Repository contents
 
 ```
-SanFrancisco_Past/
-    SanFrancisco_Past.usd            Past scene
-    animations/  assets/  layer/  plugins/  Past_Sequence/
-    scripts/                         Python scripts for water, fog, sky, swans and birds
+README.md
+.gitignore
+.gitattributes
+SanFranciscoShorelinr_FinalUSDSubmission_DasAnwesha/
+    SanFrancisco_Past/
+        SanFrancisco_Past.usd            Past scene
+        animations/  assets/  layer/  plugins/
+        scripts/                         Python scripts for water, fog, sky, swans and birds
 
-SanFrancisco_Present/
-    SanFrancisco_Present.usd         Present scene
-    data/                            2026 monthly NOAA water level CSV
-    animations/  assets/  layers/  plugins/  PresentSequence/
-    scripts/                         Python scripts for the waterfront, boat, gulls, people,
-                                     fog and the data-driven water and monitor
+    SanFrancisco_Present/
+        SanFrancisco_Present.usd         Present scene
+        data/                            2026 monthly NOAA water level CSV
+        animations/  assets/  layers/  plugins/
+        scripts/                         Python scripts for the waterfront, boat, gulls, people,
+                                         fog and the data-driven water and monitor
 
-Scene3_SanFrancisco_Shoreline_Future/
-    SanFrancisco_FutureWaterFront_2030_2100.usd    Future scene
-    data/                            Sea level rise scenario CSV
-    animations/  assets/  layers/  plugins/  FutureSequence/
-    scripts/                         Python scripts for the lab, platforms, robot, drones,
-                                     displays and the data-driven water
-
-SanFranciscoShoreline_Submission.mp4    1-minute final video (1920x1080)
+    Scene3_SanFrancisco_Shoreline_Future/
+        SanFrancisco_FutureWaterFront_2030_2100.usd    Future scene (stored with Git LFS)
+        data/                            Sea level rise scenario CSV
+        animations/  assets/  layers/  plugins/
+        scripts/                         Python scripts for the lab, platforms, robot, drones,
+                                         displays and the data-driven water
 ```
+
+The rendered image sequences and the final 1-minute video (1920x1080) are not in this repository because they are too large for GitHub.
 
 ## Opening the project
 
 1. Install NVIDIA Omniverse USD Composer (or another Kit-based Omniverse app).
-2. Download or clone the whole repository. Keep each era's folder together, since the scenes reference their own assets, layers and animations by relative path.
+2. Download or clone the whole repository (install Git LFS first if you clone from the command line, so the Future scene downloads in full). Keep each era's folder together, since the scenes reference their own assets, layers and animations by relative path.
 3. Open the `.usd` file for the era you want to see, give the assets a moment to load, and press Play on the timeline to run the animation and data-driven behaviors.
 
 The scenes are large, so allow some time for the download and for the first load in Omniverse.
